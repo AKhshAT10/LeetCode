@@ -142,6 +142,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/AKhshAT10/LeetCode/tree/master/0338-counting-bits) |
 | [2351-first-letter-to-appear-twice](https://github.com/AKhshAT10/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 ## Stack
 |  |
@@ -195,6 +196,7 @@
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKhshAT10/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/AKhshAT10/LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0338-counting-bits](https://github.com/AKhshAT10/LeetCode/tree/master/0338-counting-bits) |
 ## Binary Search
 |  |
 | ------- |
