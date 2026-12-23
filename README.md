@@ -10,6 +10,7 @@
 | [0152-maximum-product-subarray](https://github.com/AKhshAT10/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/AKhshAT10/LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AKhshAT10/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/AKhshAT10/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AKhshAT10/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/AKhshAT10/LeetCode/tree/master/0455-assign-cookies) |
@@ -42,6 +43,7 @@
 | [0001-two-sum](https://github.com/AKhshAT10/LeetCode/tree/master/0001-two-sum) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AKhshAT10/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/AKhshAT10/LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/AKhshAT10/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AKhshAT10/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1331-rank-transform-of-an-array](https://github.com/AKhshAT10/LeetCode/tree/master/1331-rank-transform-of-an-array) |
@@ -58,6 +60,7 @@
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AKhshAT10/LeetCode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3115-maximum-prime-difference](https://github.com/AKhshAT10/LeetCode/tree/master/3115-maximum-prime-difference) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AKhshAT10/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -101,6 +104,7 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/AKhshAT10/LeetCode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/AKhshAT10/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AKhshAT10/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0455-assign-cookies](https://github.com/AKhshAT10/LeetCode/tree/master/0455-assign-cookies) |
@@ -137,6 +141,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/AKhshAT10/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
 ## Stack
 |  |
@@ -190,4 +195,8 @@
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/AKhshAT10/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/AKhshAT10/LeetCode/tree/master/0152-maximum-product-subarray) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
