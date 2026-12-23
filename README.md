@@ -141,6 +141,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/AKhshAT10/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/AKhshAT10/LeetCode/tree/master/0338-counting-bits) |
 | [2351-first-letter-to-appear-twice](https://github.com/AKhshAT10/LeetCode/tree/master/2351-first-letter-to-appear-twice) |
@@ -164,6 +165,7 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/AKhshAT10/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0347-top-k-frequent-elements](https://github.com/AKhshAT10/LeetCode/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
