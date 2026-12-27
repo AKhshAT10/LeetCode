@@ -1,25 +1,24 @@
 class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
-         vector<int> vec;
-        sort(nums.begin(),nums.end());
-        unordered_map<int,int> mpp;
-        for(int num : nums){
-            mpp[num]++;
-        }
-        
-        vector<pair<int,int>>      freq(mpp.begin(), mpp.end());
-        
-        sort(freq.begin(), freq.end(),
-             [](pair<int,int>& a, pair<int,int>& b){
-                 return a.second > b.second;
-             });
-            
-        for(pair<int,int> it : freq){
-            vec.push_back(it.first);
+         vector<int> ans;
+         map<int,int> mpp;
+         //unki frequency ke saath lia
+         for(int i=0;i<nums.size();i++){
+            mpp[nums[i]]++;
+         }
+         //isme automatically j highest frequency wale hai wo arrange ho jaenge , pehle frequency
+         priority_queue<pair<int,int>> pq;
+         for(auto it : mpp){
+            pq.push({it.second,it.first});
+         }
+
+         //abb highest wale vector mei dalo 
+         while(k>0){
+            ans.push_back(pq.top().second);
+            pq.pop();
             k--;
-            if(k==0) break;
-        }
-        return vec;
+         }
+         return ans;
     }
 };
