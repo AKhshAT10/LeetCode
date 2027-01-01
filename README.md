@@ -47,6 +47,7 @@
 | [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/AKhshAT10/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/AKhshAT10/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0970-powerful-integers](https://github.com/AKhshAT10/LeetCode/tree/master/0970-powerful-integers) |
 | [1331-rank-transform-of-an-array](https://github.com/AKhshAT10/LeetCode/tree/master/1331-rank-transform-of-an-array) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/AKhshAT10/LeetCode/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AKhshAT10/LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -62,6 +63,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/AKhshAT10/LeetCode/tree/master/0268-missing-number) |
+| [0970-powerful-integers](https://github.com/AKhshAT10/LeetCode/tree/master/0970-powerful-integers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/AKhshAT10/LeetCode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3115-maximum-prime-difference](https://github.com/AKhshAT10/LeetCode/tree/master/3115-maximum-prime-difference) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AKhshAT10/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -172,6 +174,7 @@
 ## Enumeration
 |  |
 | ------- |
+| [0970-powerful-integers](https://github.com/AKhshAT10/LeetCode/tree/master/0970-powerful-integers) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AKhshAT10/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Divide and Conquer
 |  |
